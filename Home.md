@@ -65,8 +65,31 @@
 ***
 
 
-order by: The order by keyword is used to sort the result-set in ascending or descending order.
+**order by:** The order by keyword is used to sort the result-set in ascending or descending order.
 
 ### Sort the products by price:
-**Syntax:** SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;
-Select * from products order by price ASC
+* **Syntax:** SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;
+* Select * from products order by price ASC
+
+
+***
+**AND Operator:** The SQL AND operator is used to filter record based on more than one condition.
+
+### Select all customers from Spain that starts with the letter 'G':
+* **Syntax:** SELECT column1, column2, ... FROM table_name WHERE condition1 AND condition2 AND condition3 ...;
+* Select * from customers where country = 'Spain' AND country_name like 'G%';
+
+**OR Operator:** The SQL OR operator is used to filter record based on more than one condition.
+
+### Select all customers from Germany or Spain:
+* **Syntax:** SELECT column1, column2, ... FROM table_name WHERE condition1 OR condition2 OR condition3 ...;
+* Select * from customers where country = 'Germany' OR country = 'Spain';
+
+**AND v/s OR**
+* **AND:** The AND operator display records if all the conditions are true.
+* **OR:** The OR operator display records if any of the condition are true.
+
+***
+
+
+
