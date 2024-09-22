@@ -46,3 +46,27 @@
 * **Syntax:** SELECT column1, column2, ... FROM table_name WHERE condition;
 * Select * from customer where country='Mexico';
 
+### Text Field v/s Numeric Field
+* SQL requires single quotes around text values(most of the database system will also allow double quotes). however, numeric fields should not enclosed in quotes.
+
+### Operators in the Where Clause:
+
+* **=:**Equal 
+* **>:** Greater than 
+* **<:** Less than
+* **>=:** Greater than or equal
+* **<=:** Less than or equal
+* **<>:** Not equal. Note: In some versions of SQL this operator may be written as != 
+* **BETWEEN:** Between a certain range 
+* **LIKE:** Search for a pattern 
+* **IN:** To specify multiple possible values for a column
+
+
+***
+
+
+order by: The order by keyword is used to sort the result-set in ascending or descending order.
+
+### Sort the products by price:
+**Syntax:** SELECT column1, column2, ... FROM table_name ORDER BY column1, column2, ... ASC|DESC;
+Select * from products order by price ASC
